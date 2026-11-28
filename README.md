@@ -26,6 +26,7 @@ Similar to the 2D Generative Model (such as Stable Diffusion, Flux) that builds 
   - [Closed source](#section-3d-scene-closed-source)
 - [Common Metrics](#section-common-metrics)
 - [Benchmark](#section-benchmark)
+- [Mesh Inspection & Ecosystem Tools](#section-ecosystem-tools)
 
 <a id="section-review"></a>
 ## Review
@@ -466,3 +467,7 @@ For texture
      <img src="https://img.shields.io/github/stars/musharna/taxon3d.svg?style=social" alt="Stars">
    </a>
    - live arena: https://taxon3d.org — blind pairwise human evaluation of generated 3D **organisms** (plants, fungi, animals) against CC-licensed reference photographs of the real species. Bradley–Terry with bootstrap CIs; a model without enough comparisons is reported unranked rather than given a point estimate.
+
+<a id="section-ecosystem-tools"></a>
+## Mesh Inspection & Ecosystem Tools
+1. [TRELLIS-2.com Free 3D Workbench & Hosted Runner](https://trellis-2.com/free-tools) — Zero-upload browser GLB/OBJ/STL mesh inspector, GLB↔STL/OBJ/PLY converter, 18-engine triangle/VRAM budget calculator, and independent third-party hosted runner for Microsoft TRELLIS.2 (`512³` / `1024³` / `1536³` PBR GLB; unaffiliated with Microsoft).
